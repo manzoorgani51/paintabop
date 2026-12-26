@@ -1,0 +1,22 @@
+{
+  "name": "paintabop",
+  "version": "1.0.0",
+  "description": "Paint anything and hear what it sounds like",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step needed for static HTML'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "music",
+    "painting",
+    "interactive",
+    "audio"
+  ],
+  "author": "Inam Gani",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
